@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+langchain-openai
+python-dotenv
+pydantic
+duckduckgo-search
+xhtml2pdf
+markdown
+langchain-community
